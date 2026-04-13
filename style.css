@@ -1,0 +1,47 @@
+body{
+  background:#0d0d0d;
+  color:white;
+  font-family:sans-serif;
+  text-align:center;
+}
+
+#robot{
+  margin-top:80px;
+}
+
+.eyes{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+}
+
+.eye{
+  width:60px;
+  height:80px;
+  background:white;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+.mouth{
+  width:120px;
+  height:50px;
+  border-bottom:5px solid white;
+  border-radius:50%;
+  margin:20px auto;
+  transition:0.3s;
+}
+
+.menu button{
+  margin:10px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:#222;
+  color:white;
+  cursor:pointer;
+}
+
+#panel{
+  margin-top:20px;
+}
